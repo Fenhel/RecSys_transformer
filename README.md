@@ -32,7 +32,8 @@
 
 - ALiBi  
 - PreNorm  
-- RMSNorm  
+- RMSNorm
+- Swiglu
 - Поддержка статических признаков  
 - Модификации attention mask для предобучения и работы с кандидатами  
 
